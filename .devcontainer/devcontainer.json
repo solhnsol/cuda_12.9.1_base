@@ -1,0 +1,19 @@
+{
+    "name": "ENA_PointMamba",
+    "runArgs": [
+        "--name", "ENA_PointMamba",
+        "--gpus", "all",
+        "-e", "DISPLAY=${env:DISPLAY}"
+    ],
+    "image": "cuda12.9.1_base",
+    "customizations": {
+        "vscode": {
+            "extensions": [
+                "mhutchie.git-graph",
+                "vscode.git",
+                "ms-toolsai.jupyter",
+                "ms-python.python"
+            ]
+        }
+    }
+}
